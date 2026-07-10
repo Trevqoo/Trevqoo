@@ -48,5 +48,5 @@ A complete 3-in-1 SaaS promotional ecosystem built from scratch:
 ### 📫 Let's Connect
 - 💼 **LinkedIn:** [in/jean-steve-pare](https://www.linkedin.com/in/jean-steve-pare-175500354/)
 - 🌐 **Live Project:** [ipromo.click](https://ipromo.click)
-
+- 🌐 **Live Project:** [Zenvvira.com](https://zenvvira.com)
 
