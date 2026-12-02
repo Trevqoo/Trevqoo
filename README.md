@@ -10,7 +10,7 @@
   <a href="https://trevqoo.com"><img src="https://img.shields.io/badge/TREVQOO_Studio-trevqoo.com-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="TREVQOO Studio" /></a>
   <a href="https://trevqoo.com/en/projects/"><img src="https://img.shields.io/badge/Portfolio-Projects-2563EB?style=for-the-badge" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/jean-steve-pare-175500354/"><img src="https://img.shields.io/badge/LinkedIn-Jean_Steve_Pare-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:stevepare2019@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-16A34A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:trevqoo@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-16A34A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 </div>
@@ -29,12 +29,12 @@ All projects below are **complete, automated-tested, and live in production**:
 
 | Project | Focus & Engineering Highlights | Tech Stack | Live Demo |
 | :--- | :--- | :--- | :--- |
-| **[VeliFacts](https://github.com/Ipromo26/velifacts)** *(Flagship)* | Autonomous 13-agent software quality, OWASP security & release-readiness platform (`97.14% F1`, EN/FR/DE, SARIF 2.1.0 & `.patch` diffs, AES-256-GCM vault) | Next.js 15 · Express · TypeScript · PostgreSQL · Playwright · Docker | [Live App](https://velifacts.netlify.app) |
-| **[API Intelligence Hub](https://github.com/Ipromo26/api-intelligence-hub)** | Enterprise bilingual B2B API observability, seller health scoring, hybrid anomaly detection & historical quota/policy simulator (32 PostgreSQL tables) | Next.js · TypeScript · PostgreSQL · Drizzle · Docker · Vitest · Playwright | [Live App](https://api-intelligence-hub.netlify.app) · [Demo](https://api-intelligence-hub.netlify.app/demo) |
-| **[FermaOne](https://github.com/Ipromo26/fermaone)** | Multi-tenant AgriTech SaaS with PostgreSQL `FORCE ROW LEVEL SECURITY`, 28-permission scoped RBAC, TOTP MFA & offline-first field PWA (Dexie) | Next.js 16 · React 19 · TypeScript · PostgreSQL RLS · Drizzle · PWA | [Live App](https://fermaone-app.netlify.app) |
-| **[Feedback Hub](https://github.com/Ipromo26/feedback-hub)** | Multi-tenant B2B product intelligence platform turning Intercom HMAC webhooks & CSV feedback into AI-categorized, human-verified feature demand | Next.js 16 · TypeScript · PostgreSQL · AES-256-GCM · OpenAI/Gemini | [Live App](https://feedback-hub-cloud.netlify.app) |
-| **[Access Hub](https://github.com/Ipromo26/access-hub)** | Multi-tenant Joiner / Mover / Leaver employee access governance platform across 95 SaaS tools with approvals, connector layer & audit logs | Next.js 16 · TypeScript · PostgreSQL · RBAC · AES-256-GCM · Vitest | [Live App](https://access-hub-cloud.netlify.app) |
-| **[Ahmed Soura × Yongonlon](https://github.com/Ipromo26/ahmed-soura)** | Bilingual (FR/EN) client web platform featuring a custom HTML5 Canvas photo editor, boutique catalog & transactional email engine | Next.js 14 · TypeScript · Tailwind CSS · Netlify | [Live Site](https://ahmed-soura.netlify.app) |
+| **[VeliFacts](https://github.com/Trevqoo/velifacts)** *(Flagship)* | Autonomous 13-agent software quality, OWASP security & release-readiness platform (`97.14% F1`, EN/FR/DE, SARIF 2.1.0 & `.patch` diffs, AES-256-GCM vault) | Next.js 15 · Express · TypeScript · PostgreSQL · Playwright · Docker | [Live App](https://velifacts.netlify.app) |
+| **[API Intelligence Hub](https://github.com/Trevqoo/api-intelligence-hub)** | Enterprise bilingual B2B API observability, seller health scoring, hybrid anomaly detection & historical quota/policy simulator (32 PostgreSQL tables) | Next.js · TypeScript · PostgreSQL · Drizzle · Docker · Vitest · Playwright | [Live App](https://api-intelligence-hub.netlify.app) · [Demo](https://api-intelligence-hub.netlify.app/demo) |
+| **[FermaOne](https://github.com/Trevqoo/fermaone)** | Multi-tenant AgriTech SaaS with PostgreSQL `FORCE ROW LEVEL SECURITY`, 28-permission scoped RBAC, TOTP MFA & offline-first field PWA (Dexie) | Next.js 16 · React 19 · TypeScript · PostgreSQL RLS · Drizzle · PWA | [Live App](https://fermaone-app.netlify.app) |
+| **[Feedback Hub](https://github.com/Trevqoo/feedback-hub)** | Multi-tenant B2B product intelligence platform turning Intercom HMAC webhooks & CSV feedback into AI-categorized, human-verified feature demand | Next.js 16 · TypeScript · PostgreSQL · AES-256-GCM · OpenAI/Gemini | [Live App](https://feedback-hub-cloud.netlify.app) |
+| **[Access Hub](https://github.com/Trevqoo/access-hub)** | Multi-tenant Joiner / Mover / Leaver employee access governance platform across 95 SaaS tools with approvals, connector layer & audit logs | Next.js 16 · TypeScript · PostgreSQL · RBAC · AES-256-GCM · Vitest | [Live App](https://access-hub-cloud.netlify.app) |
+| **[Ahmed Soura × Yongonlon](https://github.com/Trevqoo/ahmed-soura)** | Bilingual (FR/EN) client web platform featuring a custom HTML5 Canvas photo editor, boutique catalog & transactional email engine | Next.js 14 · TypeScript · Tailwind CSS · Netlify | [Live Site](https://ahmed-soura.netlify.app) |
 
 ---
 
